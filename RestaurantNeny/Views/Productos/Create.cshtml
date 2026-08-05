@@ -1,0 +1,91 @@
+﻿@model RestaurantNeny.Models.Producto
+
+
+<h1>Registrar Producto</h1>
+
+
+<form asp-action="Create" method="post">
+
+
+    <div class="mb-3">
+
+        <label>Nombre</label>
+
+        <input asp-for="Nombre"
+               id="NombreProducto"
+               class="form-control" />
+
+        <span asp-validation-for="Nombre"
+              class="text-danger"></span>
+
+    </div>
+
+
+
+    <div class="mb-3">
+
+        <label>Descripción</label>
+
+        <textarea asp-for="Descripcion"
+                  id="DescripcionProducto"
+                  class="form-control"></textarea>
+
+    </div>
+
+
+
+    <div class="mb-3">
+
+        <label>Categoría</label>
+
+        <input asp-for="Categoria"
+               id="CategoriaProducto"
+               class="form-control" />
+
+    </div>
+
+
+
+    <div class="mb-3">
+
+        <label>Precio</label>
+
+        <input asp-for="Precio"
+               id="PrecioProducto"
+               class="form-control" />
+
+    </div>
+
+
+
+    <div class="mb-3">
+
+        <label>
+            <input asp-for="Disponible"
+                   id="DisponibleProducto" />
+
+            Disponible
+        </label>
+
+    </div>
+
+
+
+    <button type="submit"
+            id="btnGuardarProducto"
+            class="btn btn-success">
+
+        Guardar
+
+    </button>
+
+
+    <a asp-action="Index"
+       class="btn btn-secondary">
+
+        Volver
+
+    </a>
+
+
+</form>

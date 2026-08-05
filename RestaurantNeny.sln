@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36717.8
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RestaurantNeny", "RestaurantNeny\RestaurantNeny.csproj", "{BA784915-0A71-436D-80E3-75F9B8DBBA32}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RestaurantNeny.Tests", "RestaurantNeny.Tests\RestaurantNeny.Tests.csproj", "{5D6D9744-8554-429D-B741-E55FC906D74A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BA784915-0A71-436D-80E3-75F9B8DBBA32}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BA784915-0A71-436D-80E3-75F9B8DBBA32}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BA784915-0A71-436D-80E3-75F9B8DBBA32}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BA784915-0A71-436D-80E3-75F9B8DBBA32}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5D6D9744-8554-429D-B741-E55FC906D74A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5D6D9744-8554-429D-B741-E55FC906D74A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5D6D9744-8554-429D-B741-E55FC906D74A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5D6D9744-8554-429D-B741-E55FC906D74A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B168376A-C849-44E0-8477-DEDF851A015F}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,83 @@
+﻿@model RestaurantNeny.Models.Producto
+
+
+<h1>Editar Producto</h1>
+
+
+<form asp-action="Edit" method="post">
+
+
+    <input type="hidden" asp-for="Id" />
+
+
+    <div class="mb-3">
+
+        <label>Nombre</label>
+
+        <input asp-for="Nombre"
+               id="NombreProducto"
+               class="form-control" />
+
+    </div>
+
+
+
+    <div class="mb-3">
+
+        <label>Descripción</label>
+
+<textarea asp-for="Descripcion"
+          id="DescripcionProducto"
+          class="form-control"></textarea>
+
+    </div>
+
+
+
+    <div class="mb-3">
+
+        <label>Categoría</label>
+
+        <input asp-for="Categoria"
+               id="CategoriaProducto"
+               class="form-control" />
+
+    </div>
+
+
+
+    <div class="mb-3">
+
+        <label>Precio</label>
+
+        <input asp-for="Precio"
+               id="PrecioProducto"
+               class="form-control" />
+
+    </div>
+
+
+
+    <div class="mb-3">
+
+        <label>
+            <input asp-for="Disponible" />
+
+            Disponible
+
+        </label>
+
+    </div>
+
+
+
+    <button type="submit"
+            id="btnActualizarProducto"
+            class="btn btn-primary">
+
+        Actualizar
+
+    </button>
+
+
+</form>

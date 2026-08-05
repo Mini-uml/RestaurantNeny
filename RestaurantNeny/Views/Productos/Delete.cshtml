@@ -1,0 +1,41 @@
+﻿@model RestaurantNeny.Models.Producto
+
+
+<h1>Eliminar Producto</h1>
+
+
+<h4>
+    ¿Seguro que deseas eliminar:
+
+    <strong>@Model.Nombre</strong>?
+
+</h4>
+
+
+
+<form asp-action="Delete">
+
+
+    <input type="hidden"
+           asp-for="Id" />
+
+
+
+    <button type="submit"
+            id="btnEliminarProducto"
+            class="btn btn-danger">
+
+        Eliminar
+
+    </button>
+
+
+    <a asp-action="Index"
+       class="btn btn-secondary">
+
+        Cancelar
+
+    </a>
+
+
+</form>

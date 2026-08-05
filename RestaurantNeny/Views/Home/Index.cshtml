@@ -1,0 +1,64 @@
+﻿@{
+    ViewData["Title"] = "Inicio";
+}
+
+
+<div class="inicio-restaurante">
+
+
+    <div class="imagen-inicio-container">
+
+        <img src="~/images/Inicio.jpg"
+             alt="RestaurantNeny"
+             class="imagen-inicio" />
+
+    </div>
+
+
+
+    <div class="bienvenida-restaurante">
+
+
+        <h1>
+            Bienvenido a RestaurantNeny 🍽️
+        </h1>
+
+
+        <p>
+            Un sistema creado para administrar
+            los productos de tu restaurante de manera
+            fácil y organizada.
+        </p>
+
+
+
+        <div class="mt-4">
+
+
+            <a asp-controller="Productos"
+               asp-action="Index"
+               class="btn btn-menu">
+
+                Ver Menú
+
+            </a>
+
+
+
+            <a asp-controller="Productos"
+               asp-action="Create"
+               id="btnAgregarProducto"
+               class="btn btn-agregar">
+
+                Agregar Producto
+
+            </a>
+
+
+        </div>
+
+
+    </div>
+
+
+</div>

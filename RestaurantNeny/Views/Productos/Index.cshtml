@@ -1,0 +1,154 @@
+﻿@model IEnumerable<RestaurantNeny.Models.Producto>
+
+@{
+    ViewData["Title"] = "Menú";
+}
+
+
+<div class="text-center mb-4">
+
+    <h1 class="display-5">
+        Menú del Restaurante 🍽️
+    </h1>
+
+    <p class="text-muted">
+        Administra los productos disponibles
+    </p>
+
+</div>
+
+
+
+<div class="mb-4">
+
+    <a asp-action="Create"
+       id="btnNuevoProducto"
+       class="btn btn-agregar">
+
+        + Nuevo Producto
+
+    </a>
+
+</div>
+
+
+
+<table class="table table-bordered table-striped">
+
+    <thead class="table-dark">
+
+        <tr>
+
+            <th>
+                Nombre
+            </th>
+
+
+            <th>
+                Descripción
+            </th>
+
+
+            <th>
+                Categoría
+            </th>
+
+
+            <th>
+                Precio
+            </th>
+
+
+            <th>
+                Disponible
+            </th>
+
+
+            <th>
+                Acciones
+            </th>
+
+        </tr>
+
+    </thead>
+
+
+
+    <tbody>
+
+
+        @foreach (var producto in Model)
+        {
+
+            <tr>
+
+
+                <td>
+                    id="producto-@producto.Id">
+                    @producto.Nombre
+                </td>
+
+
+
+                <td>
+                    @producto.Descripcion
+                </td>
+
+
+
+                <td>
+                    @producto.Categoria
+                </td>
+
+
+
+                <td>
+                    @producto.Precio
+                </td>
+
+
+
+                <td>
+
+                    @(producto.Disponible ? "Sí" : "No")
+
+                </td>
+
+
+
+                <td>
+
+
+                    <a asp-action="Edit"
+   asp-route-id="@producto.Id"
+   id="editar-@producto.Id"
+   class="btn btn-warning btn-sm">
+
+    Editar
+
+</a>
+
+
+
+                    <a asp-action="Delete"
+   asp-route-id="@producto.Id"
+   id="eliminar-@producto.Id"
+   class="btn btn-danger btn-sm">
+
+    Eliminar
+
+</a>
+
+
+                </td>
+
+
+            </tr>
+
+        }
+
+
+    </tbody>
+
+
+</table>
