@@ -80,7 +80,7 @@ RestaurantNeny
 1. Clonar el repositorio.
 
 ```bash
-git clone https://github.com/TU-USUARIO/RestaurantNeny.git
+git clone https://github.com/Mini-uml/RestaurantNeny.git
 ```
 
 2. Abrir la solución en Visual Studio.
